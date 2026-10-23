@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router'
 import { Toaster } from 'sonner'
+import RegistarVisita from '@/components/site/RegistarVisita'
 import RotaProtegida from '@/components/admin/RotaProtegida'
 import Home from '@/pages/Home'
 import PoliticaPrivacidade from '@/pages/PoliticaPrivacidade'
@@ -11,6 +12,7 @@ import { AuthProvider } from '@/lib/auth'
 const Layout = lazy(() => import('@/components/admin/Layout'))
 const Login = lazy(() => import('@/pages/admin/Login'))
 const Dashboard = lazy(() => import('@/pages/admin/Dashboard'))
+const Visitas = lazy(() => import('@/pages/admin/Visitas'))
 const Leads = lazy(() => import('@/pages/admin/Leads'))
 const Clientes = lazy(() => import('@/pages/admin/Clientes'))
 const ClienteDetalhe = lazy(() => import('@/pages/admin/ClienteDetalhe'))
@@ -37,6 +39,7 @@ export default function App() {
   return (
     <AuthProvider>
       <BrowserRouter>
+        <RegistarVisita />
         <Suspense fallback={<AEspera />}>
           <Routes>
             <Route path="/" element={<Home />} />
@@ -52,6 +55,7 @@ export default function App() {
               }
             >
               <Route index element={<Dashboard />} />
+              <Route path="visitas" element={<Visitas />} />
               <Route path="leads" element={<Leads />} />
               <Route path="clientes" element={<Clientes />} />
               <Route path="clientes/:id" element={<ClienteDetalhe />} />
