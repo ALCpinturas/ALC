@@ -85,8 +85,11 @@ export default function PoliticaPrivacidade() {
           <section>
             <h2 className="font-display text-2xl text-alc-black">Cookies</h2>
             <p className="mt-2">
-              Este site não utiliza cookies de terceiros, publicidade nem ferramentas de análise de
-              tráfego. Só existem os dados que nos envia pelos formulários.
+              Este site não utiliza cookies, publicidade nem ferramentas de análise de terceiros.
+              Contamos as visualizações de página com um sistema próprio e anónimo: guardamos apenas
+              a página vista, o domínio de onde veio, o tipo de dispositivo e um identificador
+              aleatório que desaparece quando fecha o separador. Não guardamos o endereço IP. Para
+              além disso, só existem os dados que nos envia pelos formulários.
             </p>
           </section>
         </div>

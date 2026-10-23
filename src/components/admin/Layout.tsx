@@ -1,4 +1,4 @@
-import { Building2, FileText, Images, LayoutDashboard, LogOut, ReceiptEuro, Settings, Users } from 'lucide-react'
+import { BarChart3, Building2, FileText, Images, LayoutDashboard, LogOut, ReceiptEuro, Settings, Users } from 'lucide-react'
 import { NavLink, Outlet, useNavigate } from 'react-router'
 import Logo from '@/components/site/Logo'
 import { useAuth } from '@/lib/auth'
@@ -11,6 +11,7 @@ const NAVEGACAO = [
   { para: '/admin/clientes', rotulo: 'Clientes', icone: Users, exato: false },
   { para: '/admin/obras', rotulo: 'Obras', icone: Building2, exato: false },
   { para: '/admin/portefolio', rotulo: 'Portefólio', icone: Images, exato: false },
+  { para: '/admin/visitas', rotulo: 'Visitas', icone: BarChart3, exato: false },
   { para: '/admin/configuracoes', rotulo: 'Config.', icone: Settings, exato: false },
 ] as const
 
@@ -85,7 +86,7 @@ export default function Layout() {
 
       <nav
         aria-label="Navegação principal"
-        className="safe-b fixed inset-x-0 bottom-0 z-30 grid grid-cols-7 border-t border-alc-line bg-white md:hidden"
+        className="safe-b fixed inset-x-0 bottom-0 z-30 grid grid-cols-8 border-t border-alc-line bg-white md:hidden"
       >
         {NAVEGACAO.map((item) => (
           <NavLink

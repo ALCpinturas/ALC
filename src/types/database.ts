@@ -309,6 +309,15 @@ export type MetricasPeriodo = {
   mediana_horas_primeiro_contacto: number | null
 }
 
+export type EstatisticasVisitas = {
+  visualizacoes: number
+  sessoes: number
+  por_dia: { dia: string; total: number; sessoes: number }[]
+  paginas: { caminho: string; total: number }[]
+  origens: { origem: string; total: number }[]
+  dispositivos: { dispositivo: string; total: number }[]
+}
+
 export type Database = {
   public: {
     Tables: {
@@ -347,6 +356,14 @@ export type Database = {
       converter_lead_em_cliente: {
         Args: { p_lead_id: string; p_lead_tabela: string }
         Returns: string
+      }
+      registar_visualizacao: {
+        Args: { p_caminho: string; p_origem: string | null; p_dispositivo: string; p_sessao: string }
+        Returns: undefined
+      }
+      estatisticas_visitas: {
+        Args: { p_inicio: string; p_fim: string }
+        Returns: EstatisticasVisitas
       }
       metricas_periodo: {
         Args: { p_inicio: string; p_fim: string }
