@@ -11,10 +11,11 @@ export interface ObraPublicaComImagens extends ObraPublicaRow {
 export async function criarObraPublica(
   dados: DadosObraPublica,
 ): Promise<{ id: string } | { erro: string }> {
-  // Nasce oculta: só aparece no site quando tiver fotografias e o administrador decidir mostrar.
+  // Nasce visível: o site só a mostra quando tiver pelo menos uma fotografia visível.
+  // O administrador pode ocultá-la a qualquer momento.
   const { data, error } = await supabase
     .from('obras_publicas')
-    .insert({ ...dados, visivel: false })
+    .insert({ ...dados, visivel: true })
     .select('id')
     .single()
   if (error || !data) return { erro: mensagemErro(error) }

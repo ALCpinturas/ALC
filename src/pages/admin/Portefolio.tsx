@@ -97,8 +97,8 @@ export default function Portefolio() {
 
       <div className="space-y-4 p-4 md:p-6">
         <p className="text-sm text-alc-ink">
-          Crie uma obra, carregue fotografias do telemóvel ou do computador e mostre-a quando
-          estiver pronta. Uma obra nova começa oculta.
+          Crie uma obra e carregue fotografias do telemóvel ou do computador. A obra aparece no
+          site assim que tiver uma fotografia; pode ocultá-la quando quiser.
         </p>
 
         {erro ? <EstadoErro mensagem={erro} aoRepetir={() => void recarregar()} /> : null}
