@@ -9,6 +9,7 @@ import { formatarData, formatarEuros } from '@/lib/format'
 import { ROTULO_ESTADO_ORCAMENTO } from '@/lib/schemas/comum'
 import { criarOrcamento } from '@/lib/hooks/useOrcamentos'
 import { mensagemErro, supabase } from '@/lib/supabase'
+import { ultimasVersoes } from '@/lib/versoes'
 import { useAuth } from '@/lib/auth'
 import type { OrcamentoRow } from '@/types/database'
 
@@ -33,7 +34,7 @@ export default function OrcamentosDaObra({ obraId, clienteId }: OrcamentosDaObra
       toast.error(`Não foi possível carregar os orçamentos. ${mensagemErro(error)}`)
       return
     }
-    setOrcamentos(data ?? [])
+    setOrcamentos(ultimasVersoes(data ?? []))
   }, [obraId])
 
   useEffect(() => {
