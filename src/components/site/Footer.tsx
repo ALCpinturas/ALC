@@ -39,11 +39,6 @@ export default function Footer() {
           <address className="mt-4 space-y-2 text-sm not-italic">
             <p>{EMPRESA.responsavel}</p>
             <p>
-              {EMPRESA.morada}
-              <br />
-              {EMPRESA.codigoPostal} {EMPRESA.localidade}
-            </p>
-            <p>
               <a
                 href={`tel:+351${EMPRESA.telefone.replace(/\s/g, '')}`}
                 className="text-alc-rose-deep underline underline-offset-4"

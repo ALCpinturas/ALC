@@ -22,8 +22,7 @@ export default function PoliticaPrivacidade() {
             <p className="mt-2">
               ALC é o nome com que trabalham três profissionais independentes, e não uma
               sociedade. O responsável pelo tratamento dos dados recolhidos neste site é{' '}
-              {EMPRESA.responsavel}, NIF {formatarNif(EMPRESA.nif)}, com morada em {EMPRESA.morada},{' '}
-              {EMPRESA.codigoPostal} {EMPRESA.localidade}. Contacto: {EMPRESA.telefone},{' '}
+              {EMPRESA.responsavel}, NIF {formatarNif(EMPRESA.nif)}. Contacto: {EMPRESA.telefone},{' '}
               {EMPRESA.email}.
             </p>
           </section>
