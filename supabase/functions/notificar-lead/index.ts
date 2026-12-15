@@ -38,6 +38,8 @@ const ROTULO_TRABALHO: Record<string, string> = {
   divisorias: 'Divisórias',
   pavimento: 'Pavimento',
   acabamentos: 'Acabamentos',
+  pichelaria: 'Pichelaria',
+  eletricidade: 'Eletricidade',
   remodelacao_geral: 'Remodelação geral',
 }
 

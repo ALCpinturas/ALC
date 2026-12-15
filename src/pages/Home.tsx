@@ -16,7 +16,7 @@ export default function Home() {
   useSeo({
     titulo: 'ALC — Remodelação de edifícios em Portugal',
     descricao:
-      'Pintura, tetos falsos e divisórias em pladur, pavimentos e acabamentos. Orçamentos claros e acompanhamento em cada fase da obra.',
+      'Pintura, tetos falsos e divisórias em pladur, pavimentos, acabamentos, pichelaria e eletricidade. Orçamentos claros e acompanhamento em cada fase da obra.',
   })
 
   return (

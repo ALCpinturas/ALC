@@ -84,6 +84,11 @@ As migrations estão em `supabase/migrations`, por ordem:
 14. `imagens_site` — fotografias da página inicial (abertura, sobre, serviços), editáveis no
     backoffice. Bucket público `site-imagens`.
 
+`20261215120000_pichelaria_eletricidade` — novas frentes de serviço: abre os tipos de
+intervenção a pichelaria e eletricidade, junta-as ao catálogo de trabalhos com preços de
+referência provisórios e cria os sítios das fotografias dos dois novos cartões de serviço.
+Tem de correr antes de publicar o site que as mostra.
+
 > `src/types/database.ts` é um espelho escrito à mão das migrations, já verificado contra a
 > base de dados real coluna a coluna. `npm run db:types` regenera-o automaticamente, mas exige
 > Docker instalado ou o projeto ligado por personal access token.

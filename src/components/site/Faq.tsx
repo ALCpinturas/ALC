@@ -7,7 +7,7 @@ const PERGUNTAS: ItemAcordeao[] = [
     id: 'obras-completas',
     pergunta: 'Fazem obras completas?',
     resposta:
-      'Sim, a ALC trabalha principalmente nas áreas de pintura, pladur, pavimentos e acabamentos, podendo coordenar diferentes trabalhos de acordo com as necessidades do projeto.',
+      'Sim. A ALC trabalha nas áreas de pintura, pladur, pavimentos, acabamentos, pichelaria e eletricidade, e coordena os diferentes trabalhos de acordo com as necessidades do projeto. Numa remodelação de cozinha ou casa de banho, por exemplo, tratamos da canalização, da instalação elétrica e dos acabamentos com a mesma equipa.',
   },
   {
     id: 'trabalhos-pequenos',

@@ -3,7 +3,14 @@ import { Link } from 'react-router'
 import { EMPRESA } from '@/lib/empresa'
 import Logo from './Logo'
 
-const FRENTES = ['Pintura', 'Tetos falsos e divisórias', 'Pavimentos', 'Acabamentos']
+const FRENTES = [
+  'Pintura',
+  'Tetos falsos e divisórias',
+  'Pavimentos',
+  'Acabamentos',
+  'Pichelaria',
+  'Eletricidade',
+]
 
 export default function Footer() {
   const ano = new Date().getFullYear()

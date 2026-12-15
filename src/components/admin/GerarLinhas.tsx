@@ -20,6 +20,8 @@ const BASE_POR_CHAVE: Record<string, Grandeza> = {
   pavimento: 'pavimento',
   acabamentos: 'paredes',
   remodelacao_geral: 'pavimento',
+  pichelaria: 'pavimento',
+  eletricidade: 'pavimento',
   rodape: 'rodape',
   estuque: 'paredes',
   preparacao_superficie: 'paredes',

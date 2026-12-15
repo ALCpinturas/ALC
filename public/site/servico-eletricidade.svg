@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Eletricidade">
+  <rect width="1200" height="900" fill="#ecebe9"/>
+  <!-- cabo do teto e lâmpada -->
+  <g fill="none" stroke="#936d62" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M820 0 V210"/>
+    <path d="M780 210 H860 V250 H780 Z"/>
+    <path d="M790 250 C700 300 700 420 770 470 V510 H870 V470 C940 420 940 300 850 250"/>
+    <path d="M790 540 H850"/>
+    <path d="M800 570 H840"/>
+  </g>
+  <path d="M770 470 C700 420 700 300 790 250 H850 C940 300 940 420 870 470 Z" fill="#f4dccf" opacity="0.6"/>
+  <!-- tomada na parede -->
+  <g fill="none" stroke="#936d62" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="230" y="420" width="260" height="260" rx="26"/>
+    <circle cx="360" cy="550" r="86"/>
+  </g>
+  <g fill="#7a4f42">
+    <circle cx="326" cy="550" r="14"/>
+    <circle cx="394" cy="550" r="14"/>
+  </g>
+  <!-- raio -->
+  <path d="M560 300 L490 430 H545 L505 560 L620 395 H560 L600 300 Z" fill="#d8b9ae" stroke="#936d62" stroke-width="10" stroke-linejoin="round"/>
+</svg>
