@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { totalLinhaCentimos, totais } from '@/lib/calculo/orcamento'
 import { CONDICOES_ORCAMENTO_PADRAO } from '@/lib/empresa'
 import { mensagemErro, supabase } from '@/lib/supabase'
+import { ultimasVersoes } from '@/lib/versoes'
 import type { EstadoOrcamento, LeadUnificada, OrcamentoRow, PrecoUnitarioRow } from '@/types/database'
 
 export interface OrcamentoComRelacoes extends OrcamentoRow {
@@ -30,18 +31,21 @@ export function useOrcamentos(filtros: FiltrosOrcamentos, limite?: number) {
     setACarregar(true)
     setErro(null)
 
+    // Estado e limite aplicam-se depois de escolher a versão mais recente: filtrar antes
+    // mostraria uma versão antiga "enviada" de um orçamento que já tem versão nova.
     let consulta = supabase.from('orcamentos').select(SELECT)
-    if (filtros.estado !== 'todos') consulta = consulta.eq('estado', filtros.estado)
     if (filtros.cliente_id !== 'todos') consulta = consulta.eq('cliente_id', filtros.cliente_id)
 
-    const ordenada = consulta.order('criado_em', { ascending: false })
-    const { data, error } = limite ? await ordenada.limit(limite) : await ordenada
+    const { data, error } = await consulta.order('criado_em', { ascending: false })
 
     if (error) {
       setErro(mensagemErro(error))
       setOrcamentos([])
     } else {
-      setOrcamentos((data ?? []) as unknown as OrcamentoComRelacoes[])
+      const atuais = ultimasVersoes((data ?? []) as unknown as OrcamentoComRelacoes[]).filter(
+        (orcamento) => filtros.estado === 'todos' || orcamento.estado === filtros.estado,
+      )
+      setOrcamentos(limite ? atuais.slice(0, limite) : atuais)
     }
     setACarregar(false)
   }, [filtros.cliente_id, filtros.estado, limite])

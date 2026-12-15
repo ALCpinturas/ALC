@@ -15,6 +15,7 @@ import Cabecalho from '@/components/admin/Cabecalho'
 import EditorLinhas from '@/components/admin/EditorLinhas'
 import EditorMedicoes from '@/components/admin/EditorMedicoes'
 import GerarLinhas from '@/components/admin/GerarLinhas'
+import VersoesOrcamento from '@/components/admin/VersoesOrcamento'
 import { TAXAS_IVA, totais } from '@/lib/calculo/orcamento'
 import { centimosParaInput, formatarEuros, parseEurosParaCentimos, primeiroNome } from '@/lib/format'
 import { useOrcamento } from '@/lib/hooks/useOrcamento'
@@ -422,6 +423,8 @@ export default function OrcamentoEditor() {
         voltarPara={obra ? `/admin/obras/${obra.id}` : '/admin/orcamentos'}
         acoes={<Badge tom="escuro">{ROTULO_ESTADO_ORCAMENTO[orcamento.estado]}</Badge>}
       />
+
+      <VersoesOrcamento numero={orcamento.numero} atualId={orcamento.id} />
 
       {bloqueado ? (
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-alc-line bg-alc-grey px-4 py-3 md:px-6">
