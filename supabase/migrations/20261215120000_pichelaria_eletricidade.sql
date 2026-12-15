@@ -89,12 +89,12 @@ alter table imagens_site
 insert into imagens_site (chave, url, texto_alternativo) values
   (
     'servico_pichelaria',
-    '/site/servico-pichelaria.svg',
-    'Pichelaria: canalização de água e esgotos, torneiras e loiças sanitárias.'
+    '/site/servico-pichelaria.jpg',
+    'Casa de banho em obra: canalização de água e esgotos à vista na parede e sanita suspensa instalada.'
   ),
   (
     'servico_eletricidade',
-    '/site/servico-eletricidade.svg',
-    'Eletricidade: quadro elétrico, tomadas, interruptores e iluminação.'
+    '/site/servico-eletricidade.jpg',
+    'Instalação elétrica em obra: quadro elétrico novo, tubos e cabos na parede e focos LED no teto.'
   )
 on conflict (chave) do nothing;

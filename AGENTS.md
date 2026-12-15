@@ -1,7 +1,8 @@
 # Projeto ALC
 
 Plataforma para a ALC, empresa portuguesa de remodelação de edifícios.
-Frentes de serviço: pintura, tetos falsos e divisórias em pladur, pavimentos, acabamentos.
+Frentes de serviço: pintura, tetos falsos e divisórias em pladur, pavimentos, acabamentos,
+pichelaria e eletricidade.
 
 ## Idioma e formatação, não negociável
 
