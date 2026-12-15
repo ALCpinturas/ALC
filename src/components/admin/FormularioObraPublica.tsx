@@ -57,7 +57,7 @@ export default function FormularioObraPublica({
         toast.error(`Não foi possível criar a obra. ${resultado.erro}`)
         return
       }
-      toast.success('Obra criada. Fica oculta até adicionar fotografias e mostrar no site.')
+      toast.success('Obra criada. Aparece no site assim que tiver pelo menos uma fotografia.')
       aoGuardar(resultado.id)
       aoFechar()
     })

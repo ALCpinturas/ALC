@@ -88,9 +88,9 @@ export default function Portefolio() {
                 className="group w-full text-left"
               >
                 <div className="aspect-[4/3] w-full overflow-hidden bg-alc-grey">
-                  {obra.imagem_capa ? (
+                  {(obra.imagem_capa ?? obra.imagens[0]?.url) ? (
                     <img
-                      src={obra.imagem_capa}
+                      src={obra.imagem_capa ?? obra.imagens[0]?.url}
                       alt={obra.titulo}
                       width={800}
                       height={600}

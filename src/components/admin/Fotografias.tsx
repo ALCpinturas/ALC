@@ -229,6 +229,16 @@ export default function Fotografias({
       }
 
       await supabase.from('obras').update({ obra_publica_id: obraPublica.id }).eq('id', obraId)
+      // Só fica visível depois de a autorização de publicação estar registada.
+      const { error: erroVisivel } = await supabase
+        .from('obras_publicas')
+        .update({ visivel: true })
+        .eq('id', obraPublica.id)
+      if (erroVisivel) {
+        setAPublicar(false)
+        toast.error(`As fotografias foram copiadas, mas a obra ficou oculta no site. Mostre-a no Portefólio. ${mensagemErro(erroVisivel)}`)
+        return
+      }
     }
 
     setAPublicar(false)
@@ -237,7 +247,7 @@ export default function Fotografias({
     setAutorizadoPor('')
 
     if (falhas.length === 0) {
-      toast.success('Fotografias copiadas. A obra fica invisível no site até ser marcada como visível.')
+      toast.success('Fotografias publicadas. A obra já aparece no site; pode ocultá-la no Portefólio.')
     } else if (publicadas === 0) {
       toast.error(`Não foi possível publicar nenhuma fotografia (${falhas.length} falharam). Tente novamente.`)
     } else {

@@ -34,7 +34,9 @@ export function useObrasPublicas() {
             .filter((imagem) => imagem.visivel)
             .sort((a, b) => a.ordem - b.ordem)
           return { ...obra, imagens }
-        }),
+        })
+        // Uma obra sem fotografias visíveis seria um cartão vazio no site.
+        .filter((obra) => obra.imagens.length > 0),
       )
     }
     setACarregar(false)

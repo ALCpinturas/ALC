@@ -220,9 +220,9 @@ export default function PortefolioObra() {
           {obra.descricao ? <p className="text-sm text-alc-ink">{obra.descricao}</p> : null}
         </div>
 
-        {!obra.visivel && obra.imagens.length === 0 ? (
+        {obra.visivel && obra.imagens.length === 0 ? (
           <p className="border-l-2 border-alc-rose-dark bg-alc-rose-light p-3 text-sm">
-            Carregue pelo menos uma fotografia e depois mostre esta obra no site.
+            Esta obra aparece no site assim que tiver pelo menos uma fotografia.
           </p>
         ) : null}
 
