@@ -116,7 +116,8 @@ export default function Contactos() {
     await formulario.submeter(async (dados) => {
       const caminhos: string[] = []
       for (const anexo of anexos) {
-        const caminho = `${crypto.randomUUID()}-${anexo.ficheiro.name}`
+        // O nome original pode ter acentos ou espaços, que o storage recusa (InvalidKey).
+        const caminho = `${crypto.randomUUID()}.jpg`
         const { error } = await supabase.storage
           .from('pedidos-fotografias')
           .upload(caminho, anexo.ficheiro, { contentType: 'image/jpeg' })
