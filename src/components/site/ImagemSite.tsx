@@ -18,6 +18,7 @@ export default function ImagemSite({
   altura,
 }: ImagemSiteProps) {
   const imagem = useSlotImagemSite(chave)
+  if (!imagem) return <div aria-hidden className={cn('size-full bg-alc-grey', className)} />
 
   return (
     <img

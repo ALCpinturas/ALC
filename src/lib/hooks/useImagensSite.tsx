@@ -37,18 +37,26 @@ export function useImagensSite() {
   return { imagens, porChave, aCarregar, erro, recarregar: carregar }
 }
 
-const ContextoImagensSite = createContext<((chave: ChaveImagemSite) => ImagemSiteResolvida) | null>(
-  null,
-)
-
-export function ImagensSiteProvider({ children }: { children: ReactNode }) {
-  const { porChave } = useImagensSite()
-  return <ContextoImagensSite.Provider value={porChave}>{children}</ContextoImagensSite.Provider>
+interface ValorContexto {
+  porChave: (chave: ChaveImagemSite) => ImagemSiteResolvida
+  aCarregar: boolean
 }
 
-export function useSlotImagemSite(chave: ChaveImagemSite): ImagemSiteResolvida {
-  const porChave = useContext(ContextoImagensSite)
-  if (porChave) return porChave(chave)
+const ContextoImagensSite = createContext<ValorContexto | null>(null)
+
+export function ImagensSiteProvider({ children }: { children: ReactNode }) {
+  const { porChave, aCarregar } = useImagensSite()
+  const valor = useMemo(() => ({ porChave, aCarregar }), [porChave, aCarregar])
+  return <ContextoImagensSite.Provider value={valor}>{children}</ContextoImagensSite.Provider>
+}
+
+/**
+ * Devolve null enquanto as imagens escolhidas no backoffice ainda estão a ser lidas.
+ * Mostrar já a predefinida fazia a imagem trocar a meio do carregamento.
+ */
+export function useSlotImagemSite(chave: ChaveImagemSite): ImagemSiteResolvida | null {
+  const contexto = useContext(ContextoImagensSite)
+  if (contexto) return contexto.aCarregar ? null : contexto.porChave(chave)
   return fundirImagensSite([]).find((imagem) => imagem.chave === chave)!
 }
 
