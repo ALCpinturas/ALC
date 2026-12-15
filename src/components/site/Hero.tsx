@@ -1,7 +1,7 @@
 import Button from '@/components/ui/Button'
 import ImagemSite from './ImagemSite'
 
-const FRENTES = ['Pintura', 'Pladur', 'Pavimentos', 'Acabamentos']
+const FRENTES = ['Pintura', 'Pladur', 'Pavimentos', 'Acabamentos', 'Pichelaria', 'Eletricidade']
 
 export default function Hero() {
   return (

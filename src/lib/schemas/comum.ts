@@ -45,6 +45,8 @@ export const TIPOS_INTERVENCAO = [
   'pladur',
   'pavimentos',
   'acabamentos',
+  'pichelaria',
+  'eletricidade',
   'remodelacao',
 ] as const
 
@@ -53,6 +55,8 @@ export const ROTULO_INTERVENCAO: Record<(typeof TIPOS_INTERVENCAO)[number], stri
   pladur: 'Tetos falsos e divisórias',
   pavimentos: 'Pavimentos',
   acabamentos: 'Acabamentos',
+  pichelaria: 'Pichelaria',
+  eletricidade: 'Eletricidade',
   remodelacao: 'Remodelação geral',
 }
 

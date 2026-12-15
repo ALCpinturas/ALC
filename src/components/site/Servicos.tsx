@@ -65,6 +65,33 @@ const SERVICOS: Servico[] = [
       'Correções e retoques finais',
     ],
   },
+  {
+    titulo: 'Pichelaria',
+    abertura: 'A canalização não se vê, mas sente-se todos os dias.',
+    imagem: 'servico_pichelaria',
+    trabalhos: [
+      'Canalização de água quente e fria',
+      'Redes de esgotos e escoamentos',
+      'Casas de banho e cozinhas',
+      'Loiças sanitárias e torneiras',
+      'Termoacumuladores',
+      'Deteção e reparação de fugas',
+      'Substituição de canalizações antigas',
+    ],
+  },
+  {
+    titulo: 'Eletricidade',
+    abertura: 'Uma instalação bem pensada dá conforto e segurança a cada divisão.',
+    imagem: 'servico_eletricidade',
+    trabalhos: [
+      'Remodelação de instalações elétricas',
+      'Quadros elétricos',
+      'Tomadas e interruptores',
+      'Pontos de luz e iluminação LED',
+      'Iluminação em tetos falsos e sancas',
+      'Reparação de avarias',
+    ],
+  },
 ]
 
 export default function Servicos() {

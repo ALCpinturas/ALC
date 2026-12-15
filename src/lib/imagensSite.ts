@@ -7,6 +7,8 @@ export const CHAVES_IMAGEM_SITE = [
   'servico_pladur',
   'servico_pavimentos',
   'servico_acabamentos',
+  'servico_pichelaria',
+  'servico_eletricidade',
 ] as const
 
 export type ChaveImagemSite = (typeof CHAVES_IMAGEM_SITE)[number]
@@ -68,6 +70,22 @@ export const SLOTS_IMAGEM_SITE: readonly DefinicaoSlotImagem[] = [
     onde: 'Cartão do serviço de acabamentos.',
     predefinida: '/site/servico-acabamentos.jpg',
     textoAlternativo: 'Pormenor de acabamento: rodapé e aros de porta alinhados com a parede.',
+    larguraMaxima: 1200,
+  },
+  {
+    chave: 'servico_pichelaria',
+    rotulo: 'Pichelaria',
+    onde: 'Cartão do serviço de pichelaria.',
+    predefinida: '/site/servico-pichelaria.jpg',
+    textoAlternativo: 'Casa de banho em obra: canalização de água e esgotos à vista na parede e sanita suspensa instalada.',
+    larguraMaxima: 1200,
+  },
+  {
+    chave: 'servico_eletricidade',
+    rotulo: 'Eletricidade',
+    onde: 'Cartão do serviço de eletricidade.',
+    predefinida: '/site/servico-eletricidade.jpg',
+    textoAlternativo: 'Instalação elétrica em obra: quadro elétrico novo, tubos e cabos na parede e focos LED no teto.',
     larguraMaxima: 1200,
   },
 ]

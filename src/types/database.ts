@@ -22,7 +22,14 @@ type Tabela<Row, Auto extends keyof Row> = {
   Relationships: []
 }
 
-export type TipoIntervencao = 'pintura' | 'pladur' | 'pavimentos' | 'acabamentos' | 'remodelacao'
+export type TipoIntervencao =
+  | 'pintura'
+  | 'pladur'
+  | 'pavimentos'
+  | 'acabamentos'
+  | 'pichelaria'
+  | 'eletricidade'
+  | 'remodelacao'
 export type EstadoLead = 'novo' | 'contactado' | 'orcamentado' | 'fechado'
 export type TipoEspaco = 'apartamento' | 'moradia' | 'comercial' | 'outro'
 export type CategoriaFoto = 'antes' | 'durante' | 'depois'
@@ -40,6 +47,8 @@ export type ChaveImagemSite =
   | 'servico_pladur'
   | 'servico_pavimentos'
   | 'servico_acabamentos'
+  | 'servico_pichelaria'
+  | 'servico_eletricidade'
 
 export type ObraPublicaRow = {
   id: string

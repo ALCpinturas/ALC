@@ -19,7 +19,7 @@ export default function TermosCondicoes() {
             <h2 className="font-display text-2xl text-alc-black">Âmbito dos serviços</h2>
             <p className="mt-2">
               A ALC presta serviços de remodelação de edifícios, nomeadamente pintura, tetos falsos
-              e divisórias em pladur, pavimentos e acabamentos. O âmbito concreto de cada obra é o
+              e divisórias em pladur, pavimentos, acabamentos, pichelaria e eletricidade. O âmbito concreto de cada obra é o
               que estiver descrito no orçamento aceite.
             </p>
           </section>

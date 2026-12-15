@@ -13,7 +13,7 @@ function linha(parcial: Partial<ImagemSiteRow> & Pick<ImagemSiteRow, 'chave'>): 
 }
 
 describe('fundirImagensSite', () => {
-  it('devolve os seis sítios mesmo sem linhas na base de dados', () => {
+  it('devolve os oito sítios mesmo sem linhas na base de dados', () => {
     const resultado = fundirImagensSite([])
     expect(resultado.map((slot) => slot.chave)).toEqual([
       'hero',
@@ -22,6 +22,8 @@ describe('fundirImagensSite', () => {
       'servico_pladur',
       'servico_pavimentos',
       'servico_acabamentos',
+      'servico_pichelaria',
+      'servico_eletricidade',
     ])
     expect(resultado.every((slot) => slot.url.startsWith('/site/'))).toBe(true)
     expect(resultado.every((slot) => !slot.personalizada)).toBe(true)

@@ -16,6 +16,8 @@ export const TRABALHOS_CALCULADORA = [
   'divisorias',
   'pavimento',
   'acabamentos',
+  'pichelaria',
+  'eletricidade',
   'remodelacao_geral',
 ] as const
 
@@ -25,6 +27,8 @@ export const ROTULO_TRABALHO: Record<(typeof TRABALHOS_CALCULADORA)[number], str
   divisorias: 'Divisórias',
   pavimento: 'Pavimento',
   acabamentos: 'Acabamentos',
+  pichelaria: 'Pichelaria',
+  eletricidade: 'Eletricidade',
   remodelacao_geral: 'Remodelação geral',
 }
 

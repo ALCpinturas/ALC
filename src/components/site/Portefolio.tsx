@@ -13,6 +13,8 @@ const FILTROS = [
   { valor: 'pladur', rotulo: 'Pladur' },
   { valor: 'pavimentos', rotulo: 'Pavimentos' },
   { valor: 'acabamentos', rotulo: 'Acabamentos' },
+  { valor: 'pichelaria', rotulo: 'Pichelaria' },
+  { valor: 'eletricidade', rotulo: 'Eletricidade' },
   { valor: 'remodelacao', rotulo: 'Remodelações' },
 ] as const
 
